@@ -1,0 +1,3 @@
+# Sleuth has no third-party Python dependencies.
+# Python 3.10+ standard library only (urllib, json, subprocess, argparse).
+# Recon tools (subfinder, httpx, nuclei) are installed by setup-sprite.sh.
